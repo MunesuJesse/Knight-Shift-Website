@@ -9,7 +9,7 @@
 <meta property="og:title" content="Knight Shift Chess Academy">
 <meta property="og:description" content="Knight Shift Chess Academy: structured chess coaching for beginners, competitive players, adults and schools. Smarter on and off the board.">
 <meta property="og:type" content="website">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "EducationalOrganization", "name": "Knight Shift Chess Academy", "slogan": "Smarter on and off the board", "telephone": "+263779566954", "email": "knightshift@gmail.com"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "EducationalOrganization", "name": "Knight Shift Chess Academy", "slogan": "Smarter on and off the board", "telephone": "+263779566954", "email": "knightshiftzw@gmail.com"}</script>
 <style>body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
 
 <style>
@@ -247,6 +247,18 @@ html{scroll-behavior:auto}
 .shero b,.shero h3{color:var(--bone);text-shadow:0 1px 14px rgba(10,4,16,.8)}
 .shero li{border-color:rgba(233,229,220,.28)}
 .f-motto{margin:18px auto 0;text-align:center;max-width:none;font:italic 400 clamp(1.15rem,1.9vw,1.55rem)/1.3 var(--serif);color:var(--bone);letter-spacing:.005em}
+.thanks{position:fixed;inset:0;z-index:300;display:grid;place-items:center;padding:24px;background:rgba(23,10,34,.95);overflow:auto;animation:thin .5s ease both}
+.thanks[hidden]{display:none}
+.th-card{position:relative;max-width:620px;width:100%;text-align:center;color:var(--bone);padding:clamp(32px,5vw,60px) clamp(22px,5vw,56px);border:1px solid rgba(194,160,99,.5);background:#1e0e2f;animation:thup .7s cubic-bezier(.2,.7,.2,1) .1s both}
+.th-card h2{font:400 clamp(2rem,4.6vw,3rem)/1.1 var(--serif);color:var(--bone);margin:22px 0 12px}
+.th-card p{color:#ebe6f0;margin:0 auto 14px;max-width:44ch}
+.th-card .th-n{color:var(--brass);font:italic 400 1.2rem/1.3 var(--serif)}
+.th-card .row{justify-content:center;margin-top:26px}
+.th-x{position:absolute;top:10px;right:14px;width:40px;height:40px;border:0;background:none;color:var(--bone);font-size:2rem;line-height:1;cursor:pointer}
+.th-mark circle{stroke-dasharray:314;stroke-dashoffset:314;animation:thdraw 1s ease .35s forwards}
+.th-mark path{stroke-dasharray:70;stroke-dashoffset:70;animation:thdraw .5s ease 1.1s forwards}
+@keyframes thin{from{opacity:0}}@keyframes thup{from{opacity:0;transform:translateY(18px)}}@keyframes thdraw{to{stroke-dashoffset:0}}
+@media (prefers-reduced-motion:reduce){.thanks,.th-card{animation:none}.th-mark circle,.th-mark path{animation:none;stroke-dashoffset:0}}
 /* top navigation */
 .sec.tb{padding-top:calc(var(--hh,80px) + clamp(40px,6vw,104px))}
 #nav{display:flex;flex-direction:row;align-items:center;justify-content:flex-end;gap:clamp(18px,2.3vw,34px);position:static;top:auto;left:auto;right:auto;width:auto;max-height:none;overflow:visible;padding:0;border:0;background:none}
@@ -401,7 +413,7 @@ header{background:var(--ink);border-color:var(--line-d)}
 <div class="page" id="pg-admissions" hidden>
 <section class="sec tb  "><div class="w"><h1 class="ptitle">Admissions</h1></div></section><section class="sec"><div class="w grid adm">
 <div class="head"><h2>Begin your enrolment</h2>
-<p style="margin-top:28px">Tell us about the player. The form prepares your message and you send it to us on WhatsApp. We then talk about placement, times and fees.</p>
+<p style="margin-top:28px">Tell us about the player and send the form. We then get back to you about placement, times and fees.</p>
 </div>
 <form id="form" novalidate>
 <div class="f full"><label for="student">Student's full name</label><input id="student" required autocomplete="off"><span class="err"></span></div>
@@ -415,12 +427,12 @@ header{background:var(--ink);border-color:var(--line-d)}
 <div class="f full"><label for="prior">Previous chess training</label><input id="prior"></div>
 <div class="f full"><label for="more">Anything else</label><textarea id="more" rows="3"></textarea></div>
 <div class="f full"><label class="check"><input type="checkbox" id="consent" required><span>I am the student aged 18 or over, or their parent or guardian, and I agree to Knight Shift using these details to reply to this enquiry.</span></label><span class="err"></span></div>
-<div class="full"><button class="btn dk" type="submit">Prepare my enquiry</button></div>
+<div class="full"><button class="btn dk" type="submit">Send enquiry</button></div>
 <div id="out" class="full" hidden>
-<p style="margin:0"><b>Your message is ready. It has not been sent yet.</b></p>
+<p style="margin:0"><b>We could not send this automatically, so it has not been sent yet. Your message is ready below.</b></p>
 <textarea id="text" rows="9" readonly aria-label="Your enquiry message"></textarea>
 <div class="row"><a class="btn dk" id="wa" target="_blank" rel="noopener" href="https://wa.me/263779566954">Open in WhatsApp</a><button class="btn" type="button" id="copy">Copy message</button></div>
-<p id="note" role="status" style="margin:0">Press send in WhatsApp, or email the copied message to knightshift@gmail.com.</p>
+<p id="note" role="status" style="margin:0">Press send in WhatsApp, or email the copied message to knightshiftzw@gmail.com.</p>
 </div>
 </form>
 </div></section>
@@ -436,7 +448,7 @@ header{background:var(--ink);border-color:var(--line-d)}
 <div class="page" id="pg-contact" hidden>
 <section class="sec tb  "><div class="w"><h1 class="ptitle">Contact</h1></div></section><section class="sec"><div class="w grid"><ul class="clist">
 <li><span class="k">Phone and WhatsApp</span><span class="v"><a href="https://wa.me/263779566954" target="_blank" rel="noopener">+263 779 566 954</a><button type="button" class="cp" data-copy="+263779566954" data-label="Copy phone number" aria-label="Copy phone number" title="Copy phone number"><svg class="i-copy" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg><svg class="i-ok" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></button></span></li>
-<li><span class="k">Email</span><span class="v">knightshift@gmail.com<button type="button" class="cp" data-copy="knightshift@gmail.com" data-label="Copy email address" aria-label="Copy email address" title="Copy email address"><svg class="i-copy" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg><svg class="i-ok" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></button></span></li>
+<li><span class="k">Email</span><span class="v">knightshiftzw@gmail.com<button type="button" class="cp" data-copy="knightshiftzw@gmail.com" data-label="Copy email address" aria-label="Copy email address" title="Copy email address"><svg class="i-copy" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg><svg class="i-ok" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></button></span></li>
 <li><span class="k">Enrolment</span><span class="v"><a href="#admissions">Use the form on the admissions page</a></span></li>
 </ul></div></section>
 </div>
@@ -450,11 +462,17 @@ header{background:var(--ink);border-color:var(--line-d)}
 <div><h4>The academy</h4><ul><li><a href="#the-academy">The academy</a></li><li><a href="#schools-and-groups">Schools and groups</a></li><li><a href="#online-chess-coaching">Online chess coaching</a></li><li><a href="#faqs">FAQs</a></li></ul></div>
 <div><h4>Programmes</h4><ul><li><a href="#programme-chess-foundations">Chess Foundations</a></li><li><a href="#programme-beginner-chess">Beginner Chess</a></li><li><a href="#programme-intermediate-chess">Intermediate Chess</a></li><li><a href="#programme-advanced-training">Advanced Training</a></li><li><a href="#programme-private-coaching">Private Coaching</a></li><li><a href="#programme-school-chess-programmes">School Chess Programmes</a></li></ul></div>
 <div><h4>Admissions</h4><ul><li><a href="#admissions">Enrol now</a></li><li><a href="#admissions" data-prog="School Chess Programmes">School Programs</a></li><li><a href="#contact">Contact</a></li></ul></div>
-<div><h4>Say hello</h4><ul><li><a href="https://wa.me/263779566954" target="_blank" rel="noopener">+263 779 566 954</a><button type="button" class="f-copy" data-copy="+263779566954">Copy</button></li><li>knightshift@gmail.com<button type="button" class="f-copy" data-copy="knightshift@gmail.com">Copy</button></li></ul></div>
+<div><h4>Say hello</h4><ul><li><a href="https://wa.me/263779566954" target="_blank" rel="noopener">+263 779 566 954</a><button type="button" class="f-copy" data-copy="+263779566954">Copy</button></li><li>knightshiftzw@gmail.com<button type="button" class="f-copy" data-copy="knightshiftzw@gmail.com">Copy</button></li></ul></div>
 </div></div>
 <div class="f-floor" aria-hidden="true"></div>
-<div class="w f-icons"><a href="https://wa.me/263779566954?text=Hello%20Knight%20Shift%2C%20I%20would%20like%20to%20ask%20about%20lessons." aria-label="Message Knight Shift on WhatsApp" title="Message Knight Shift on WhatsApp" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/><g transform="translate(7.3 7.1) scale(.4)"><path stroke-width="3.6" d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></g></svg></a><a href="mailto:knightshift@gmail.com" aria-label="Email Knight Shift" title="Email Knight Shift"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg></a><a href="tel:+263779566954" aria-label="Call Knight Shift on +263 779 566 954" title="Call Knight Shift on +263 779 566 954"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></a></div>
+<div class="w f-icons"><a href="https://wa.me/263779566954?text=Hello%20Knight%20Shift%2C%20I%20would%20like%20to%20ask%20about%20lessons." aria-label="Message Knight Shift on WhatsApp" title="Message Knight Shift on WhatsApp" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/><g transform="translate(7.3 7.1) scale(.4)"><path stroke-width="3.6" d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></g></svg></a><a href="mailto:knightshiftzw@gmail.com" aria-label="Email Knight Shift" title="Email Knight Shift"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg></a><a href="tel:+263779566954" aria-label="Call Knight Shift on +263 779 566 954" title="Call Knight Shift on +263 779 566 954"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></a></div>
 <div class="w legal"><span>© 2027 Knight Shift Chess Academy</span></div></footer>
+<div id="thanks" class="thanks" role="dialog" aria-modal="true" aria-labelledby="th-h" hidden><div class="th-card"><button type="button" class="th-x" aria-label="Close">&times;</button>
+<svg class="th-mark" viewBox="0 0 120 120" width="96" height="96" fill="none" stroke="#c2a063" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="60" cy="60" r="50"/><path d="M38 61l15 15 30-33"/></svg>
+<h2 id="th-h">Thank you. Your move has been made.</h2>
+<p id="th-n" class="th-n"></p>
+<p>We have your details and will get back to you soon to talk about placement, times and fees.</p>
+<div class="row"><a class="btn gold" href="#home" data-close>Back to home</a><a class="btn" href="https://wa.me/263779566954" target="_blank" rel="noopener">Message us on WhatsApp</a></div></div></div>
 <script>
 (function(){
 var nav=document.getElementById("nav");
@@ -466,6 +484,7 @@ document.addEventListener("click",function(e){var a=e.target.closest("[data-prog
 if(a.dataset.prog)$("programme").value=a.dataset.prog;if(a.dataset.note&&!$("more").value)$("more").value=a.dataset.note;});
 
 /* enquiry form */
+var SHEET="https://script.google.com/macros/s/AKfycbwlYV3cNxrLxmDXiWE9SrahnGc0l8w8XvwLY8Ib668ThZUHctmvrDTHbSRT8mzr1UTVdQ/exec";/* paste the Google Apps Script web app URL between the quotes */
 var form=$("form"),out=$("out");
 function check(el){var m="";
 if(el.type==="checkbox"){if(!el.checked)m="Tick this box so we can reply to you.";}
@@ -480,10 +499,14 @@ var bad=["student","dob","guardian","email","phone","consent"].map($).filter(fun
 if(bad.length){out.hidden=true;bad[0].focus();return;}
 var rows=[["Student","student"],["Date of birth","dob"],["Parent or guardian","guardian"],["Email","email"],["Phone","phone"],["Programme","programme"],["Experience","exp"],["Format","format"],["Previous training","prior"],["Notes","more"]];
 var t="Hello Knight Shift, I would like to enquire about enrolment.\n"+rows.filter(function(r){return $(r[1]).value.trim();}).map(function(r){return r[0]+": "+$(r[1]).value.trim();}).join("\n");
-$("text").value=t;$("wa").href="https://wa.me/263779566954?text="+encodeURIComponent(t);out.hidden=false;out.scrollIntoView({block:"nearest"});});
+var P={submitted:new Date().toISOString(),consent:"Yes"};["student","dob","guardian","email","phone","programme","exp","format","prior","more"].forEach(function(id){P[id]=$(id).value.trim();});
+function manual(){$("text").value=t;$("wa").href="https://wa.me/263779566954?text="+encodeURIComponent(t);out.hidden=false;out.scrollIntoView({block:"nearest"});}
+if(!SHEET){manual();return;}
+var btn=form.querySelector("button[type=submit]");btn.disabled=true;btn.textContent="Sending...";
+fetch(SHEET,{method:"POST",mode:"no-cors",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify(P)}).then(function(){thank(P.student);form.reset();out.hidden=true;},manual).then(function(){btn.disabled=false;btn.textContent="Send enquiry";});});
 form.addEventListener("input",function(){out.hidden=true;});
 $("copy").onclick=function(){function fail(){$("text").select();$("note").textContent="Copying was blocked. The message is selected so you can copy it yourself.";}
-try{navigator.clipboard.writeText($("text").value).then(function(){$("note").textContent="Copied. Now send it to +263 779 566 954 or knightshift@gmail.com.";},fail);}catch(e){fail();}};
+try{navigator.clipboard.writeText($("text").value).then(function(){$("note").textContent="Copied. Now send it to +263 779 566 954 or knightshiftzw@gmail.com.";},fail);}catch(e){fail();}};
 
 /* footer: open a programme, copy contacts */
 document.addEventListener("click",function(e){var c=e.target.closest("[data-copy]");if(!c)return;function done(s){if(c.classList.contains("cp")){var ok=s==="Copied";c.classList.toggle("ok",ok);c.title=c.ariaLabel=ok?"Copied":"Select the text to copy it";setTimeout(function(){c.classList.remove("ok");c.title=c.ariaLabel=c.dataset.label;},2000);return;}c.textContent=s;setTimeout(function(){c.textContent="Copy";},2000);}
@@ -526,6 +549,11 @@ $("tg").classList.toggle("cur",h.indexOf("programme")===0);
 setNav(false);onS();scrollTo(0,0);
 if(!first){var t=$("pg-"+h).querySelector("h1");if(t){t.tabIndex=-1;t.focus({preventScroll:true});}}}
 addEventListener("hashchange",function(){route(false);});route(true);
+var th=document.getElementById("thanks"),thBack=null;
+function thank(n){document.getElementById("th-n").textContent=n?"Enquiry received for "+n+".":"";th.hidden=false;document.body.style.overflow="hidden";thBack=document.activeElement;th.querySelector(".th-x").focus();}
+function thClose(){th.hidden=true;document.body.style.overflow="";if(thBack&&thBack.focus)thBack.focus();}
+th.addEventListener("click",function(e){if(e.target===th||e.target.closest("[data-close]")||e.target.closest(".th-x"))thClose();});
+document.addEventListener("keydown",function(e){if(e.key==="Escape"&&!th.hidden)thClose();});
 function setNav(o){var m=document.getElementById("menu"),n=document.getElementById("nav");n.classList.toggle("open",o);m.setAttribute("aria-expanded",o);m.setAttribute("aria-label",o?"Close menu":"Open menu");if(!o)setMenu(false);}
 document.getElementById("menu").onclick=function(){setNav(!document.getElementById("nav").classList.contains("open"));};
 document.getElementById("nav").addEventListener("click",function(e){if(e.target.closest("a"))setNav(false);});
